@@ -1,5 +1,5 @@
 * text=auto eol=lf
 *.sh text eol=lf
-META-INF/com/google/android/update-binary text eol=lf
+rec/META-INF/com/google/android/update-binary text eol=lf
 *.bat text eol=crlf
 *.cmd text eol=crlf
